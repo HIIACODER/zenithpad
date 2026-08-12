@@ -11,10 +11,10 @@ It is made of 2 separate 3d printable pieces.
 Made in Fusion 360.
 
 # PCB
-Here is my PCB! It was made in KiCad.
-Schematic:
+Here is my PCB! It was made in KiCad.  
+Schematic:  
 ![screenshot](assets/Schematic.png "Schematic")
-PCB:
+PCB:  
 ![screenshot](assets/PCB.png "PCB")
 
 # Firmware Overview
@@ -24,10 +24,10 @@ The left rotary encoder zooms in and out. The right one increases and decreases 
 # BOM
 Here should be everything you need to make this hackpad
 
-6x Cherry MX Switches
-6x DSA Keycaps
-4x M3x5x4 Heatset inserts
-4X M3x12mm SHCS Bolts
-2x EC11 Rotary Encoder
-1x XIAO RP2040
-1x Case (2 printed parts)
+* 6x Cherry MX Switches
+* 6x DSA Keycaps
+* 4x M3x5x4 Heatset inserts
+* 4X M3x12mm SHCS Bolts
+* 2x EC11 Rotary Encoder
+* 1x XIAO RP2040
+* 1x Case (2 printed parts)
