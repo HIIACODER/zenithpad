@@ -3,7 +3,7 @@ A macropad with 2 rotary encoders and 6 keys! Runs on KMK firmware.
 # Features
 3d printed case, with a top and bottom section.
 Two EC11 rotary encoders.
-6 Keys.
+6 Keys. 
 # CAD Model
 Everything fits together using 4 M3 Bolts and heatset inserts. 4 for the case.
 ![screenshot](assets/CAD.png "CAD")
@@ -17,9 +17,10 @@ Schematic:
 PCB:  
 ![screenshot](assets/PCB.png "PCB")
 
+
 # Firmware Overview
 This hackpad uses KMK firmware for everything.
-The left rotary encoder zooms in and out. The right one increases and decreases volume. Press any to mute.
+The left rotary encoder zooms in and out. The right one increases and decreases volume. Press any to mute. All the other keys are function keys (F13-F18) so I can easily reassign them to another tool later.
 
 # BOM
 Here should be everything you need to make this hackpad
