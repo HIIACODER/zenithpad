@@ -21,7 +21,7 @@ PCB:
 # Firmware Overview
 This hackpad uses KMK firmware for everything.
 The left rotary encoder zooms in and out. The right one increases and decreases volume. Press any to mute. All the other keys are function keys (F13-F18) so I can easily reassign them to another tool later.
-
+To install, upload the KMK firmware package, and then add the main.py file.
 # BOM
 Here should be everything you need to make this hackpad
 
